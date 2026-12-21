@@ -3,5 +3,5 @@
   "installer_url": "https://github.com/kheirddinedidin21-ai/AutoStock-Updates/releases/download/untagged-be84488a4471bdd5b43f/AutoStock_Setup.exe",
   "sha256": "15BE000E22E57B836E2E3116F47069F9146B4EF638CAB68166829C187C21B3BC",
   "description": "Mise à jour AutoStock version 1.0.3",
-  "mandatory": false
+  "mandatory": false,
 }
